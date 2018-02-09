@@ -1,0 +1,1 @@
+We have a slack for development and testing, which you can [join](https://join.slack.com/t/libpurple/shared_invite/enQtMzEyNzYyODkyNDA0LTE2ZDZlYWMzMjRkYzI0YjNjMzJhODllYjBlZjk2OThhM2JmNmVhNWRlZDViY2FiNGM0MjZjMDNmZjEwMzI4NWE), but use github issues for any problems for faster response.
